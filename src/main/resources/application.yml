@@ -1,0 +1,27 @@
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+
+spring:
+  datasource:
+    url: jdbc:postgresql://${PGHOST:localhost}:${PGPORT:5432}/${PGDATABASE:ocmanager}
+    username: ${PGUSER:postgres}
+    password: ${PGPASSWORD:}
+    hikari:
+      maximum-pool-size: 5
+  flyway:
+    enabled: true
+
+app:
+  # SHA-256 hex of the admin key. Generate locally, never commit the raw key.
+  admin-key-hash: ${ADMIN_KEY_HASH:}
+  # Random secret used to sign member tokens (at least 32 characters).
+  jwt-secret: ${JWT_SECRET:}
+  # Base64 of 32 random bytes, used to encrypt the stored Torn catalogue key.
+  secret-enc-key: ${SECRET_ENC_KEY:}
+  token-hours: 12
+  torn-base: https://api.torn.com
+
+logging:
+  level:
+    root: INFO

@@ -1,0 +1,150 @@
+			Cap X		Pheonix X (29107)		Med X (9528)		Helvete X (18560)		Circle X (22932)	
+crime_name	level	role_name	min_cpr	Show/Hide?	min_cpr	Show/Hide?	min_cpr	Show/Hide?	min_cpr	Show/Hide?	min_cpr	Show/Hide?
+First Aid and Abet	1	Decoy	68	Show	68	Show	68	Show			70	Hide
+First Aid and Abet	1	Picklock	68	Show	68	Show	68	Show			70	Hide
+First Aid and Abet	1	Pickpocket	68	Show	68	Show	68	Show			70	Hide
+Mob Mentality	1	Looter #1	68	Show	68	Show	68	Show			70	Hide
+Mob Mentality	1	Looter #2	68	Show	68	Show	68	Show			70	Hide
+Mob Mentality	1	Looter #3	68	Show	68	Show	68	Show			70	Hide
+Mob Mentality	1	Looter #4	68	Show	68	Show	68	Show			70	Hide
+Pet Project	1	Kidnapper	68	Show	68	Show	68	Show			70	Hide
+Pet Project	1	Muscle	68	Show	68	Show	68	Show			70	Hide
+Pet Project	1	Picklock	68	Show	68	Show	68	Show			70	Hide
+Best of the Lot	2	Car Thief	68	Show	68	Show	68	Show			70	Hide
+Best of the Lot	2	Imitator	68	Show	68	Show	68	Show			70	Hide
+Best of the Lot	2	Muscle	68	Show	68	Show	68	Show			70	Hide
+Best of the Lot	2	Picklock	68	Show	68	Show	68	Show			70	Hide
+Cash Me If You Can	2	Lookout	68	Show	68	Show	68	Show			70	Hide
+Cash Me If You Can	2	Thief #1	68	Show	68	Show	68	Show			70	Hide
+Cash Me If You Can	2	Thief #2	68	Show	68	Show	68	Show			70	Hide
+Thou Shalt Not Steal	2	Picklock	68	Show	68	Show	68	Show			70	Hide
+Thou Shalt Not Steal	2	Pickpocket	68	Show	68	Show	68	Show			70	Hide
+Thou Shalt Not Steal	2	Thief	68	Show	68	Show	68	Show			70	Hide
+Gaslight The Way	3	Imitator #1	68	Show	68	Show	68	Show			70	Show
+Gaslight The Way	3	Imitator #2	68	Show	68	Show	68	Show			70	Show
+Gaslight The Way	3	Imitator #3	68	Show	68	Show	68	Show			70	Show
+Gaslight The Way	3	Looter #1	68	Show	68	Show	68	Show			60	Show
+Gaslight The Way	3	Looter #2	68	Show	68	Show	68	Show			40	Show
+Gaslight The Way	3	Looter #3	68	Show	68	Show	68	Show			70	Show
+Market Forces	3	Arsonist	68	Show	68	Show	68	Show			40	Show
+Market Forces	3	Enforcer	68	Show	68	Show	68	Show			70	Show
+Market Forces	3	Lookout	68	Show	68	Show	68	Show			70	Show
+Market Forces	3	Muscle	68	Show	68	Show	68	Show			70	Show
+Market Forces	3	Negotiator	68	Show	68	Show	68	Show			70	Show
+Smoke And Wing Mirrors	3	Car Thief	68	Show	68	Show	68	Show			70	Show
+Smoke And Wing Mirrors	3	Hustler #1	68	Show	68	Show	68	Show			40	Show
+Smoke And Wing Mirrors	3	Hustler #2	68	Show	68	Show	68	Show			70	Show
+Smoke And Wing Mirrors	3	Imitator	68	Show	68	Show	68	Show			70	Show
+Plucking the Lotus Petal	4	Hustler	68	Show	68	Show	68	Show			70	Show
+Plucking the Lotus Petal	4	Muscle	68	Show	68	Show	68	Show			70	Show
+Plucking the Lotus Petal	4	Robber #1	68	Show	68	Show	68	Show			70	Show
+Plucking the Lotus Petal	4	Robber #2	68	Show	68	Show	68	Show			70	Show
+Snow Blind	4	Hustler	68	Show	68	Show	68	Show			70	Show
+Snow Blind	4	Imitator	68	Show	68	Show	68	Show			70	Show
+Snow Blind	4	Muscle #1	68	Show	68	Show	68	Show			50	Show
+Snow Blind	4	Muscle #2	68	Show	68	Show	68	Show			50	Show
+Stage Fright	4	Enforcer	70	Show	70	Show	70	Show			70	Show
+Stage Fright	4	Lookout	67	Show	67	Show	67	Show			50	Show
+Stage Fright	4	Muscle #1	70	Show	70	Show	70	Show			70	Show
+Stage Fright	4	Muscle #2	60	Show	60	Show	60	Show			50	Show
+Stage Fright	4	Muscle #3	67	Show	67	Show	67	Show			60	Show
+Stage Fright	4	Sniper	70	Show	70	Show	70	Show			70	Show
+Counter Offer	5	Engineer	70	Show	70	Show	70	Show			70	Show
+Counter Offer	5	Hacker	70	Show	70	Show	70	Show			68	Show
+Counter Offer	5	Looter	70	Show	70	Show	70	Show			66	Show
+Counter Offer	5	Picklock	70	Show	70	Show	70	Show			69	Show
+Counter Offer	5	Robber	70	Show	70	Show	70	Show			70	Show
+Guardian Ángels	5	Enforcer	70	Show	70	Show	70	Show			70	Show
+Guardian Ángels	5	Engineer	70	Show	70	Show	70	Show			70	Show
+Guardian Ángels	5	Hustler	70	Show	70	Show	70	Show			70	Show
+Honey Trap	5	Enforcer	60	Show	60	Show	60	Show			68	Show
+Honey Trap	5	Muscle #1	70	Show	70	Show	70	Show			70	Show
+Honey Trap	5	Muscle #2	70	Show	70	Show	70	Show			70	Show
+No Reserve	5	Car Thief	68	Show	68	Show	68	Show			70	Hide
+No Reserve	5	Engineer	68	Show	68	Show	68	Show			70	Hide
+No Reserve	5	Techie	68	Show	68	Show	68	Show			70	Hide
+Bidding War	6	Bomber #1	60	Show	60	Show	60	Show			68	Show
+Bidding War	6	Bomber #2	65	Show	65	Show	65	Show			70	Show
+Bidding War	6	Driver	65	Show	65	Show	65	Show			70	Show
+Bidding War	6	Robber #1	60	Show	60	Show	60	Show			68	Show
+Bidding War	6	Robber #2	65	Show	65	Show	65	Show			70	Show
+Bidding War	6	Robber #3	70	Show	70	Show	70	Show			70	Show
+Dish It Out	6	Assassin	70	Show	70	Show	70	Show			70	Show
+Dish It Out	6	Engineer	67	Show	67	Show	67	Show			70	Show
+Dish It Out	6	Muscle	70	Show	70	Show	70	Show			70	Show
+Dish It Out	6	Saboteur #1	67	Show	67	Show	67	Show			70	Show
+Dish It Out	6	Saboteur #2	67	Show	67	Show	67	Show			68	Show
+Leave No Trace	6	Imitator	70	Show	70	Show	70	Show			70	Show
+Leave No Trace	6	Negotiator	67	Show	67	Show	67	Show			70	Show
+Leave No Trace	6	Techie	67	Show	67	Show	67	Show			70	Show
+Sneaky Git Grab	6	Hacker	68	Show	68	Show	68	Show			69	Show
+Sneaky Git Grab	6	Imitator	68	Show	68	Show	68	Show			69	Show
+Sneaky Git Grab	6	Pickpocket	72	Show	72	Show	72	Show			70	Show
+Sneaky Git Grab	6	Techie	68	Show	68	Show	68	Show			69	Show
+Cleared for Takeoff	7	Interrogator	70	Show	70	Show	70	Show			65	Show
+Cleared for Takeoff	7	Imitator	70	Show	70	Show	70	Show			65	Show
+Cleared for Takeoff	7	Assassin	66	Show	66	Show	66	Show			65	Show
+Cleared for Takeoff	7	Pickpocket	66	Show	66	Show	66	Show			65	Show
+Cleared for Takeoff	7	Techie	66	Show	66	Show	66	Show			65	Show
+Cleared for Takeoff	7	Lookout	66	Show	66	Show	66	Show			65	Show
+Blast From The Past	7	Bomber	70	Show	70	Show	70	Show			65	Show
+Blast From The Past	7	Engineer	70	Show	70	Show	70	Show			65	Show
+Blast From The Past	7	Hacker	66	Show	66	Show	66	Show			65	Show
+Blast From The Past	7	Muscle	73	Show	73	Show	73	Show			65	Show
+Blast From The Past	7	Picklock #1	66	Show	66	Show	66	Show			65	Show
+Blast From The Past	7	Picklock #2	UNPAID	Show	UNPAID	Show	45	Show			65	Show
+Window of Opportunity	7	Engineer	65	Show	65	Show	65	Show			65	Show
+Window of Opportunity	7	Looter #1	65	Show	65	Show	65	Show			65	Show
+Window of Opportunity	7	Looter #2	77	Show	77	Show	77	Show			65	Show
+Window of Opportunity	7	Muscle #1	77	Show	77	Show	77	Show			65	Show
+Window of Opportunity	7	Muscle #2	65	Show	65	Show	65	Show			65	Show
+Break The Bank	8	Muscle #1	64	Show	64	Show	64	Show			65	Show
+Break The Bank	8	Muscle #2	63	Show	63	Show	63	Show			60	Show
+Break The Bank	8	Muscle #3	68	Show	68	Show	68	Show			70	Show
+Break The Bank	8	Robber	64	Show	64	Show	64	Show			60	Show
+Break The Bank	8	Thief #1	UNPAID	Show	UNPAID	Show	45	Show			60	Show
+Break The Bank	8	Thief #2	68	Show	68	Show	68	Show			70	Show
+Clinical Precision	8	Assassin	66	Show	66	Show	66	Show			60	Show
+Clinical Precision	8	Cat Burglar	68	Show	68	Show	68	Show			60	Show
+Clinical Precision	8	Cleaner	68	Show	68	Show	68	Show			60	Show
+Clinical Precision	8	Imitator	72	Show	72	Show	72	Show			70	Show
+Lock Stock	8	Smuggler	68	Show	68	Show	68	Show			60	Show
+Lock Stock	8	Assassin	72	Show	72	Show	72	Show			60	Show
+Lock Stock	8	Muscle #1	68	Show	68	Show	68	Show			60	Show
+Lock Stock	8	Muscle #2	68	Show	68	Show	68	Show			60	Show
+Lock Stock	8	Hacker	68	Show	68	Show	68	Show			60	Show
+Manifest Cruelty	8	Hacker	100	Hide	100	Hide	100	Show			60	Show
+Manifest Cruelty	8	Interrogator	100	Hide	100	Hide	100	Show			60	Show
+Manifest Cruelty	8	Reviver	100	Hide	100	Hide	100	Show			60	Show
+Manifest Cruelty	8	Cat Burglar	100	Hide	100	Hide	100	Show			60	Show
+Ship Happens	8	Spy	70	Show	70	Show	70	Show			60	Show
+Ship Happens	8	Engineer	65	Show	65	Show	65	Show			60	Show
+Ship Happens	8	Hustler	65	Show	65	Show	65	Show			60	Show
+Ship Happens	8	Assassin	65	Show	65	Show	65	Show			60	Show
+Ship Happens	8	Interrogator	70	Show	70	Show	70	Show			60	Show
+Stacking The Deck	8	Cat Burglar	68	Show	68	Show	68	Show			60	Show
+Stacking The Deck	8	Driver	UNPAID	Show	UNPAID	Show	45	Show			60	Show
+Stacking The Deck	8	Hacker	68	Show	68	Show	68	Show			60	Show
+Stacking The Deck	8	Imitator	70	Show	70	Show	70	Show			60	Show
+Ace In The Hole	9	Driver	61	Show	61	Show	61	Show			60	Show
+Ace In The Hole	9	Hacker	67	Show	67	Show	67	Show			60	Show
+Ace In The Hole	9	Imitator	69	Show	69	Show	69	Show			60	Show
+Ace In The Hole	9	Muscle #1	67	Show	67	Show	67	Show			60	Show
+Ace In The Hole	9	Muscle #2	67	Show	67	Show	67	Show			60	Show
+Hostile Takeover	9	Kidnapper	67	Show	67	Show	67	Show			60	Show
+Hostile Takeover	9	Engineer	67	Show	67	Show	67	Show			60	Show
+Hostile Takeover	9	Cat Burglar	67	Show	67	Show	67	Show			60	Show
+Hostile Takeover	9	Muscle	69	Show	69	Show	69	Show			60	Show
+Hostile Takeover	9	Hacker	67	Show	67	Show	67	Show			60	Show
+Hostile Takeover	9	Negotiator	69	Show	69	Show	69	Show			60	Show
+Gone Fission	9	Bomber	100	Hide	100	Hide	100	Hide			60	Show
+Gone Fission	9	Engineer	100	Hide	100	Hide	100	Hide			60	Show
+Gone Fission	9	Hijacker	100	Hide	100	Hide	100	Hide			60	Show
+Gone Fission	9	Imitator	100	Hide	100	Hide	100	Hide			60	Show
+Gone Fission	9	Pickpocket	100	Hide	100	Hide	100	Hide			60	Show
+Crane Reaction	10	Bomber	100	Hide	100	Hide	100	Hide			60	Show
+Crane Reaction	10	Engineer	100	Hide	100	Hide	100	Hide			60	Show
+Crane Reaction	10	Lookout	100	Hide	100	Hide	100	Hide			60	Show
+Crane Reaction	10	Muscle #1	100	Hide	100	Hide	100	Hide			60	Show
+Crane Reaction	10	Muscle #2	100	Hide	100	Hide	100	Hide			60	Show
+Crane Reaction	10	Sniper	100	Hide	100	Hide	100	Hide			60	Show
