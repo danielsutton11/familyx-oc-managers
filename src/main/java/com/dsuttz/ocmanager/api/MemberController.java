@@ -21,12 +21,15 @@ public class MemberController {
     private final ConfigService config;
     private final EditorService editors;
     private final AuditService audit;
+    private final org.springframework.jdbc.core.JdbcTemplate db;
 
-    public MemberController(CatalogueService catalogue, ConfigService config, EditorService editors, AuditService audit) {
+    public MemberController(CatalogueService catalogue, ConfigService config, EditorService editors, AuditService audit,
+                            org.springframework.jdbc.core.JdbcTemplate db) {
         this.catalogue = catalogue;
         this.config = config;
         this.editors = editors;
         this.audit = audit;
+        this.db = db;
     }
 
     private static Actor actor(Member m) {
@@ -78,6 +81,17 @@ public class MemberController {
                                                         @RequestHeader(value = "If-Match", required = false) String ifMatch) {
         editors.requireEditor(m);
         return saved(config.copyFrom(m.factionId(), sourceFactionId, ConfigService.parseIfMatch(ifMatch), actor(m)));
+    }
+
+    /** Other active factions on the service with settings to copy (for "Copy from faction"). Editors only. */
+    @GetMapping("/factions")
+    public List<Map<String, Object>> factions(@RequestAttribute(Member.ATTR) Member m) {
+        editors.requireEditor(m);
+        return db.queryForList("""
+                SELECT f.faction_id AS "factionId", f.name,
+                       (SELECT count(*) FROM oc_crime_config c WHERE c.faction_id = f.faction_id) AS "configuredCrimes"
+                FROM faction f WHERE f.active AND f.faction_id <> ? ORDER BY f.name
+                """, m.factionId());
     }
 
     public record EditorRequest(long playerId, String playerName) {}

@@ -34,6 +34,8 @@ public class TornClient {
         public int tornCode() { return tornCode; }
         /** Torn error codes that mean the key itself is bad (incorrect, disabled, paused, inactive owner). */
         public boolean isBadKey() { return tornCode == 2 || tornCode == 10 || tornCode == 13 || tornCode == 18; }
+        /** Torn error 6: the player ID doesn't exist. */
+        public boolean isBadId() { return tornCode == 6; }
     }
 
     public record Profile(long playerId, String name, long factionId) {}
@@ -43,6 +45,13 @@ public class TornClient {
         JsonNode r = get(base + "/user/?selections=profile&comment=ocmanager&key=" + URLEncoder.encode(apiKey, StandardCharsets.UTF_8), null);
         long factionId = r.path("faction").path("faction_id").asLong(0);
         return new Profile(r.path("player_id").asLong(), r.path("name").asText(""), factionId);
+    }
+
+    /** v1 basic profile of any player: their current name. Torn error 6 = no such player. */
+    public String playerName(String apiKey, long playerId) {
+        JsonNode r = get(base + "/user/" + playerId + "?selections=basic&comment=ocmanager&key=" + URLEncoder.encode(apiKey, StandardCharsets.UTF_8), null);
+        String name = r.path("name").asText("");
+        return name.isBlank() ? null : name;
     }
 
     /** v2 organized crimes catalogue. */

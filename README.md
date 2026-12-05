@@ -157,7 +157,8 @@ The crime list also refreshes daily at 04:17 UTC and on start-up if it's over a 
 | PUT | `/api/config/crimes/{crimeKey}` | Editor (`If-Match` → 409 if stale) |
 | PUT | `/api/config/rules` | Editor |
 | POST | `/api/config/copy-from/{factionId}` | Editor |
-| GET/POST | `/api/editors` | Editor |
+| GET | `/api/factions` | Editor (other factions to copy from) |
+| GET/POST | `/api/editors` | Editor (POST `{playerId}`; name looked up from Torn) |
 | DELETE | `/api/editors/{playerId}` | Editor |
 | GET | `/api/audit?before=&limit=` | Editor |
 
